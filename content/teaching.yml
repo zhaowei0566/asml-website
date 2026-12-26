@@ -1,0 +1,36 @@
+# Courses. level: undergraduate | graduate
+# To record a new semester, just add it to "terms".
+
+- number: "MAE 4513"
+  title: "Aerospace Structures"
+  level: undergraduate
+  terms: "Fall 2021, Fall 2023-2026"
+  description: "Design and analysis of flight structures, 2D and 3D elasticity, composite behavior, stress and deflection of thin-skinned stiffened structures, and an introduction to finite element methods."
+  textbook: "Megson, Aircraft Structures for Engineering Students"
+
+- number: "MAE 3403"
+  title: "Computer Methods in Analysis and Design"
+  level: undergraduate
+  terms: "Fall 2022, Spring 2024-2026"
+  description: "Linear algebra, numerical methods, statistics and computer methods applied to the design, analysis and simulation of mechanical, thermal and fluid systems."
+
+- number: "MAE 4020"
+  title: "Mechanics of Advanced Composites"
+  level: undergraduate
+  terms: "Fall 2026"
+  description: "Mechanics of composite structures, laminate manufacturing and testing, micromechanics, classical lamination theory, failure criteria (maximum stress and Tsai-Wu), thermal stress, moisture effects, and development of a composite analysis program."
+  textbook: "Hyer, Stress Analysis of Fiber-Reinforced Composite Materials, updated edition, 2009"
+
+- number: "MAE 5503"
+  title: "Mechanics of Advanced Composites for Structural Design"
+  level: graduate
+  terms: "Spring 2023, Fall 2026"
+  description: "Mechanics of composite structures, laminate manufacturing and testing, micromechanics, classical lamination theory, failure criteria (maximum stress and Tsai-Wu), thermal stress, moisture effects, and development of a composite analysis program."
+  textbook: "Hyer, Stress Analysis of Fiber-Reinforced Composite Materials, updated edition, 2009"
+
+- number: "MAE 5933"
+  title: "Aeroelasticity"
+  level: graduate
+  terms: "Spring 2022"
+  description: "Static and dynamic aeroelastic phenomena (divergence, control surface effectiveness, lift redistribution, flutter), conventional and modern solution methods, typical sections and classical models, and recent vehicles such as the truss-braced wing and X-56A."
+  textbook: "Hodges and Pierce, Introduction to Structural Dynamics and Aeroelasticity, 2002; Dowell (ed.), A Modern Course in Aeroelasticity, 6th ed., 2022"

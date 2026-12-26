@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="wrap page">
+  <h1>Research</h1>
+  <p class="lede">{{ site.tagline }}</p>
+  {% for a in research %}
+  <section class="area-block" id="{{ a.id }}">
+    <div class="area-head">
+      <h2>{{ a.title }}</h2>
+      <p>{{ a.summary }}</p>
+    </div>
+    <div class="projects">
+      {% for p in a.projects %}
+      <article>
+        {% if p.photo_path %}<figure><img src="{{ p.photo_path }}" alt="{{ p.caption or p.title }}" loading="lazy">{% if p.caption %}<figcaption>{{ p.caption }}</figcaption>{% endif %}</figure>{% endif %}
+        <h3>{{ p.title }}</h3>
+        <p>{{ p.text | inline }}</p>
+        {% if p.sponsor %}<p class="meta">Sponsor: {{ p.sponsor }}</p>{% endif %}
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+</div>
+{% endblock %}

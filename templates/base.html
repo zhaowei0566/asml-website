@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page == "index" %}{{ site.name }} | {{ site.university }}{% else %}{{ page_label }} | {{ site.short_name }} at {{ site.university }}{% endif %}</title>
+<meta name="claude:search" content="Website of the Aerospace Structures and Materials Laboratory at Oklahoma State University. Visitors read about the lab's research, people, publications, news, teaching, facilities and open positions. A clean academic lab site in white, black and orange.">
+<meta name="description" content="{{ site.name }} at {{ site.university }}. {{ site.tagline }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">{{ site.short_name }}</span>
+      <span class="brand-name">{{ site.name }}<br><span>{{ site.university }}</span></span>
+    </a>
+    <nav aria-label="Main">
+      {% for href, label, slug in nav %}
+      <a href="{{ href }}"{% if slug == page %} aria-current="page"{% endif %}>{{ label }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+{% block main %}{% endblock %}
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <p class="foot-name">{{ site.name }}</p>
+      <p>{{ site.university }}, {{ site.since }} to present</p>
+    </div>
+    <address>
+      <a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a><br>
+      {{ site.contact.phone }}<br>
+      {{ site.contact.address }}
+    </address>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="wrap page">
+  <h1>Publications</h1>
+  <p class="jump">
+    {% for s in sections %}<a href="#{{ s.id }}">{{ s.label }} <span>{{ s.count }}</span></a>{% endfor %}
+    {% for l in site.pi.links[:1] %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
+  </p>
+
+  {% for s in sections %}
+  <section id="{{ s.id }}">
+    <h2>{{ s.label }}</h2>
+    {% for year, items in s.years %}
+    <div class="year">
+      <h3>{{ year }}</h3>
+      <ol class="pubs">
+        {% for p in items %}
+        <li>
+          <span class="tag">{{ p.tag }}</span>
+          <p>
+            {{ p.authors_html }}, “{{ p.title }},” <em>{{ p.venue }}</em>{% if p.details %}, {{ p.details }}{% endif %}.
+            <span class="pub-links">
+              {% if p.doi %}<a href="{{ p.link }}">doi:{{ p.doi }}</a>{% elif p.link %}<a href="{{ p.link }}">Link</a>{% endif %}
+              {% if p.preprint %}<a href="{{ p.preprint }}">Preprint</a>{% endif %}
+              {% if p.code %}<a href="{{ p.code }}">Code</a>{% endif %}
+              {% if p.note %}<span class="pill">{{ p.note | inline }}</span>{% endif %}
+            </span>
+          </p>
+        </li>
+        {% endfor %}
+      </ol>
+    </div>
+    {% endfor %}
+  </section>
+  {% endfor %}
+</div>
+{% endblock %}

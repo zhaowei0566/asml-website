@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="wrap page">
+  <h1>Facilities</h1>
+  {% for g in facilities %}
+  <section class="area-block">
+    <div class="area-head"><h2>{{ g.group }}</h2></div>
+    <div class="projects">
+      {% for f in g["items"] %}
+      <article>
+        <h3>{{ f.name }}</h3>
+        {% if f.text %}<p>{{ f.text | inline }}</p>{% endif %}
+        {% if f.specs %}<ul class="specs">{% for s in f.specs %}<li>{{ s }}</li>{% endfor %}</ul>{% endif %}
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+</div>
+{% endblock %}

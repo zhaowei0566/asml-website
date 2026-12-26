@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="wrap page narrow">
+  <h1>Lab news</h1>
+  {% for year, items in news_years %}
+  <section class="year">
+    <h2>{{ year }}</h2>
+    <ol class="news">
+      {% for n in items %}
+      <li>
+        <time>{{ n.label }}</time>
+        <div>
+          <p>{{ n.text | inline }}</p>
+          {% if n.photo_path %}<figure><img src="{{ n.photo_path }}" alt="{{ n.caption or '' }}" loading="lazy">{% if n.caption %}<figcaption>{{ n.caption }}</figcaption>{% endif %}</figure>{% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+  {% endfor %}
+</div>
+{% endblock %}

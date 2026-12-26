@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="wrap page narrow">
+  <h1>Teaching</h1>
+  {% for label, items in courses %}
+  {% if items %}
+  <section>
+    <h2>{{ label }} courses</h2>
+    {% for c in items %}
+    <article class="course">
+      <p class="tag">{{ c.number }}</p>
+      <div>
+        <h3>{{ c.title }}</h3>
+        <p class="meta">{{ c.terms }}</p>
+        <p>{{ c.description | inline }}</p>
+        {% if c.textbook %}<p class="meta">Text: {{ c.textbook }}</p>{% endif %}
+      </div>
+    </article>
+    {% endfor %}
+  </section>
+  {% endif %}
+  {% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,40 @@
+# Research areas and projects.
+# Each area has a short summary, a list of topics, and projects.
+# A project can have: title, text, sponsor (optional), photo (optional,
+# file name in static/img/research/), caption (optional).
+
+- id: "structures-materials"
+  title: "Structures and materials"
+  summary: "Composite analysis, fabrication and testing; additively manufactured structures; computational structural analysis; inflatable structures."
+  projects:
+    - title: "Advanced composite materials and manufacturing"
+      text: "We build tow-steered laminates with our collaborative robotic automated fiber placement tool (CRAFT), and model what the process really produces: gaps, overlaps and wrinkles identified from images are carried into structural analysis and design optimization."
+    - title: "Additively manufactured structures"
+      text: "Topology optimization, machine-learning-based design, 3D printing and mechanical testing of stiffened thin-walled and lattice structures."
+    - title: "Inflatable structures"
+      text: "Aeroelastic response and flutter of inflatable wings, with theory backed by modal and flutter experiments."
+
+- id: "dynamics-aeroelasticity"
+  title: "Structural dynamics and aeroelasticity"
+  summary: "Semi-analytical flutter and divergence analysis, flight dynamics coupled with aeroelasticity, aeroelastic optimization, flutter testing and modal identification."
+  projects:
+    - title: "Distributed propulsion aircraft wings"
+      text: "Flutter analysis of swept wings carrying distributed propulsors, using a semi-analytical Jacobi-Ritz method. Masses distributed along the leading edge raise the flutter speed, while added surfaces on the pods lower it."
+    - title: "Dynamics of very flexible structures"
+      text: "Geometric nonlinearity stiffens the bending and torsion of very thin plates and separates their frequencies, which raises the flutter speed. Studied with tightly coupled nonlinear structural and aeroelastic analysis and low-cost wind tunnel tests."
+    - title: "Flight dynamics and aeroelasticity of flexible wings"
+      text: "Coupling between flight dynamics and structural flexibility can produce body freedom flutter. We study it with flight test data and numerical simulation."
+    - title: "Aeroelasticity of truss-braced wings"
+      text: "Nonlinear aeroelastic analysis of the SUGAR truss-braced wing wind tunnel model, including the effect of in-plane loads."
+
+- id: "mdo"
+  title: "Multidisciplinary design, analysis and optimization"
+  summary: "Multi-level optimization, integer programming, gradient-based L1-norm optimization, reduced-order modeling and high-performance computing, applied to aircraft design and inverse problems such as finite element model updating."
+  projects:
+    - title: "Design, manufacturing, testing and model updating"
+      text: "An end-to-end capability covering airplane design, manufacturing, ground static and vibration testing, flight testing and numerical model updating."
+      sponsor: "NASA Performance Adaptive Aeroelastic Wing (PAAW) project"
+    - title: "MDO of large transport wings"
+      text: "Fully coupled aeroelastic analysis with trim and flutter for a large transport wing, using composite beam models and bi-level optimization: particle swarm at the upper level, gradient-based at the lower level. Design freedoms include curvilinear spars, ribs and stringers and tow-steered laminates."
+    - title: "Morphing wings"
+      text: "Multiobjective optimization of NASA's variable-camber continuous trailing-edge flap (VCCTEF) on a blended-wing-body, trading actuator energy against aerodynamic drag."

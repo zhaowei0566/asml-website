@@ -1,0 +1,55 @@
+# Facilities, grouped. Add an item to a group, or add a new group.
+# "specs" is optional: a list of short lines.
+
+- group: "Manufacturing"
+  items:
+    - name: "CRAFT: Collaborative Robotic Automated Fiber-placement Tool"
+      text: "Robotic arm-assisted manufacturing: automated fiber placement of composite laminates and large-scale 3D printing, including large airfoil wing sections."
+    - name: "Composite manufacturing and curing"
+      text: "Fabrication of carbon-fiber, glass-fiber and Kevlar laminates with room-temperature vacuum bag curing."
+      specs:
+        - "OV301 precision benchtop curing oven, 1070 x 500 x 500 mm"
+    - name: "3D printers"
+      text: "Resin, PLA and composite printing."
+      specs:
+        - "Anycubic resin printer"
+        - "Ultimaker S3"
+        - "Craftbot"
+
+- group: "Testing"
+  items:
+    - name: "Instron load frame"
+      text: "Compression and tensile testing."
+    - name: "Image Suite (ATRC)"
+      text: "Non-destructive measurement of material properties, available on campus."
+    - name: "Vibration testing"
+      text: "Under development in the lab."
+    - name: "Flight testing"
+      text: "At Oklahoma State University through USRI."
+
+- group: "Sensors"
+  items:
+    - name: "ROBOTIQ FT 300-S force/torque sensor"
+      text: "Three-axis force and moment measurement."
+      specs:
+        - "Force range: +/-300 N (Fx, Fy), +/-600 N (Fz)"
+        - "Moment range: +/-30 N-m"
+        - "1000 Hz data stream over USB, Ethernet or TCP/IP"
+    - name: "MICRO-EPSILON LLT3000-25 laser profile scanner"
+      text: "Laser displacement and profile measurement."
+      specs:
+        - "25 mm measuring width (X)"
+        - "100 mm +/-12 mm stand-off distance (Z)"
+        - "Resolution: 12 um (X), 3 um (Z)"
+
+- group: "Computing"
+  items:
+    - name: "OSU High Performance Computing Center: Pete supercomputer"
+      text: "Campus cluster used for large structural and multiscale simulations. [Details at hpcc.okstate.edu](https://hpcc.okstate.edu/pete-supercomputer.html)."
+      specs:
+        - "164 compute nodes: dual Intel Skylake 6130 CPUs, 96 GB RAM each"
+        - "12 large-memory nodes: 768 GB RAM each"
+        - "1 super-memory node: 1.5 TB RAM"
+        - "10 GPU nodes: dual NVIDIA Quadro RTX 6000 (20 GPUs total)"
+        - "100 Gb/s Intel Omni-Path interconnect"
+        - "360 TB parallel file system, Slurm workload manager"

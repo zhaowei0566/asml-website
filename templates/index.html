@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <p class="eyebrow">{{ site.university }}</p>
+      <h1>{{ site.name }}</h1>
+      <p class="lede">{{ site.tagline }}</p>
+      <p class="hero-text">{{ site.intro }}</p>
+      <p class="actions">
+        <a class="btn" href="research.html">Our research</a>
+        <a class="btn ghost" href="positions.html">Join the lab</a>
+      </p>
+    </div>
+    <figure class="tow">
+      {{ tow_svg }}
+      <figcaption>Tow-steered ply &lt;0|45&gt;: the fiber angle varies linearly from 0° at the plate center to 45° at its edges.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="wrap band two-col">
+  <div>
+    <div class="head-row">
+      <h2>Latest news</h2>
+      <a class="more" href="news.html">All news</a>
+    </div>
+    <ol class="news">
+      {% for n in news[:site.home_news_count] %}
+      <li>
+        <time>{{ n.label }}</time>
+        <div>
+          <p>{{ n.text | inline }}</p>
+          {% if n.photo_path %}<figure><img src="{{ n.photo_path }}" alt="{{ n.caption or '' }}" loading="lazy">{% if n.caption %}<figcaption>{{ n.caption }}</figcaption>{% endif %}</figure>{% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+  <aside class="side">
+    <h2>Openings</h2>
+    {% if open_positions %}
+    <ul class="open-list">
+      {% for p in open_positions %}
+      <li><span class="pill open">Open</span> {{ p.title }}</li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <p>No positions are open right now.</p>
+    {% endif %}
+    <a class="more" href="positions.html">How to apply</a>
+
+    <h2 class="gap">Recent papers</h2>
+    <ul class="mini-pubs">
+      {% for p in recent_journal %}
+      <li>{% if p.link %}<a href="{{ p.link }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}<span>{{ p.venue }}, {{ p.year }}</span></li>
+      {% endfor %}
+    </ul>
+    <a class="more" href="publications.html">All publications</a>
+  </aside>
+</section>
+
+<section class="band wash">
+  <div class="wrap">
+    <h2>Research areas</h2>
+    <div class="areas">
+      {% for a in research %}
+      <a class="area" href="research.html#{{ a.id }}">
+        <h3>{{ a.title }}</h3>
+        <p>{{ a.summary }}</p>
+      </a>
+      {% endfor %}
+    </div>
+    {% if site.sponsors %}
+    <p class="sponsors"><span>Supported by</span> {{ site.sponsors | join(" · ") }}</p>
+    {% endif %}
+  </div>
+</section>
+{% endblock %}

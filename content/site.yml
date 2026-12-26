@@ -1,0 +1,59 @@
+# Lab-wide settings. Shown in the header, home page and footer of every page.
+
+name: "Aerospace Structures and Materials Laboratory"
+short_name: "ASML"
+university: "Oklahoma State University"
+since: 2021
+tagline: "Design, analysis, manufacturing and testing of structural and material concepts for advanced flight vehicles."
+intro: >-
+  We combine computational mechanics with hands-on manufacturing and testing.
+  Current work centers on tow-steered composite laminates made by automated
+  fiber placement, multiscale modeling of composites, additively manufactured
+  structures, and aeroelasticity.
+
+# How many news items the home page shows.
+home_news_count: 6
+
+contact:
+  email: "wzhao@okstate.edu"
+  phone: "+1-405-744-6446"
+  address: "300 Engineering South Building, Stillwater, OK 74078, USA"
+  form: "https://forms.gle/mZUR6L4dWHL6hD118"
+
+pi:
+  name: "Wei Zhao"
+  title: "Assistant Professor, Mechanical and Aerospace Engineering"
+  photo: ""            # e.g. wei-zhao.jpg, placed in static/img/people/
+  bio: >-
+    Dr. Zhao joined Oklahoma State University in August 2021. He received his
+    PhD in Aerospace Engineering from Virginia Tech, where he then worked as a
+    research associate and research scientist from 2017 to 2021. His research
+    covers structures and materials, aeroelasticity, and multidisciplinary
+    design optimization. His work was featured in the Aerospace America
+    Year in Review in 2017 and 2019.
+  honors:
+    - "Best Topic Organizer Award, ASME SSDM Conference (2026)"
+    - "AIAA Abe Zarem Educator Award (2024)"
+    - "Collier Aerospace HyperX / AIAA Structures Best Paper Award (2024)"
+    - "Senior Member, AIAA"
+    - "Member, AIAA Structures Technical Committee"
+    - "Member, ASME Structures and Materials Technical Committee"
+  links:
+    - label: "Google Scholar"
+      url: "https://scholar.google.com/citations?user=Ly6JA44AAAAJ"
+    - label: "GitHub"
+      url: "https://github.com/zhaowei0566"
+    - label: "ResearchGate"
+      url: "https://www.researchgate.net/profile/Wei-Zhao-52"
+    - label: "OSU MAE faculty page"
+      url: "https://ceat.okstate.edu/mae/faculty-staff/index.html"
+
+# Names that are set in bold in the publication list.
+highlight_authors: ["Zhao, W.", "Zhao W.", "Zhao,W.", "Zhao, W", "Wei Zhao"]
+
+sponsors:
+  - "NASA"
+  - "NASA Oklahoma EPSCoR"
+  - "OCAST"
+  - "OAIRE"
+  - "OSU CEAT"

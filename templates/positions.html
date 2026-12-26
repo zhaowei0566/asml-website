@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="wrap page narrow">
+  <h1>Join us</h1>
+  <p class="lede">Questions about any of these? Email Dr. {{ site.pi.name.split(" ")[-1] }} at <a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a>{% if site.contact.form %} or use the <a href="{{ site.contact.form }}">contact form</a>{% endif %}.</p>
+  {% for p in positions %}
+  <article class="position">
+    <div class="head-row">
+      <h2>{{ p.title }}</h2>
+      {% if p.open %}<span class="pill open">Open</span>{% else %}<span class="pill closed">Not open now</span>{% endif %}
+    </div>
+    {{ p.body | blocks }}
+  </article>
+  {% endfor %}
+</div>
+{% endblock %}

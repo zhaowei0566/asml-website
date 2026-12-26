@@ -1,0 +1,40 @@
+# Open positions. Set "open: true" when a position is available:
+# the page marks it as open and the home page announces it.
+#
+# "body" takes plain paragraphs. Lines starting with "- " become a list.
+# Links work like [this](https://example.com).
+
+- title: "Graduate research assistant (PhD / MS)"
+  open: false
+  body: |
+    There are no funded graduate research assistant positions at the moment. Please check back later.
+
+    If you have external funding (a government scholarship, company sponsorship, or personal funds) and your interests fit the group, you are welcome to reach out.
+
+- title: "Undergraduate research assistant"
+  open: true
+  body: |
+    OSU undergraduates are welcome to join the lab for research experience. Positions may be paid, but pay is not guaranteed. Email Dr. Zhao to start the conversation.
+
+    Funding sources worth checking:
+
+    - OSU University College undergraduate research opportunities
+    - OSU outside scholarships
+    - CEAT scholarships
+
+- title: "Postdoctoral researcher"
+  open: false
+  body: |
+    There are no funded postdoctoral positions at the moment. When one opens, the description, required qualifications and application instructions will be posted here.
+
+- title: "Visiting and exchange students"
+  open: true
+  body: |
+    Short-term visits are arranged case by case, based on research fit, timing and available supervision. To apply, email Dr. Zhao with:
+
+    - Your CV
+    - A brief statement of research interests
+    - Your preferred visit period and duration
+    - A short description of relevant skills or prior projects
+
+    If there is a good match, we will discuss topics and the visiting procedure with your home institution.

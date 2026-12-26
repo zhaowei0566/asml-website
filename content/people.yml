@@ -1,0 +1,127 @@
+# Group members (the PI is set in site.yml).
+#
+# group: phd | ms | undergrad | researcher
+# A person WITHOUT an "end" date is listed as a current member.
+# When someone leaves, add "end" (and "now" if you know where they went):
+# they move to the alumni table automatically.
+#
+# Copy this block for a new member:
+#
+# - name: "First Last"
+#   group: phd
+#   role: "PhD student"
+#   start: "2027-01"
+#   topic: "Research topic"
+#   award: ""          # optional
+#   photo: ""          # optional: file name in static/img/people/
+
+- name: "Md Raqibul Hasan Prince"
+  group: phd
+  role: "PhD student"
+  start: "2022-08"
+  topic: "Composite structures modeling and manufacturing"
+  award: "John Brammer Graduate Research Fellowship"
+  note: "MS in Mechanical and Aerospace Engineering, ASML, 2025"
+
+- name: "Susmit Das Gupta"
+  group: phd
+  role: "PhD student"
+  start: "2026-01"
+  topic: "Multiscale modeling of composite structures and materials"
+
+- name: "Sourabh Verma"
+  group: phd
+  role: "PhD student"
+  start: "2026-01"
+  topic: "Multiscale modeling of composite structures and materials"
+
+- name: "Levi Peck"
+  group: undergrad
+  role: "Undergraduate researcher"
+  start: "2025-08"
+  topic: "Automated fiber placement composite manufacturing"
+  award: "CEAT Undergraduate Research Scholar"
+
+- name: "Marianne Phu"
+  group: undergrad
+  role: "Undergraduate researcher"
+  start: "2026-10"
+  topic: "Composite filament winding manufacturing"
+  award: "CEAT Undergraduate Research Scholar"
+
+# ---------- Former members ----------
+
+- name: "Ariyah Cato"
+  group: undergrad
+  role: "Freshman Research Scholar"
+  start: "2025-09"
+  end: "2026-05"
+  topic: "Robotic automated fiber placement"
+
+- name: "JP Remond"
+  group: undergrad
+  role: "CEAT Undergraduate Research Scholar"
+  start: "2025-08"
+  end: "2026-05"
+  topic: "Additive manufacturing and testing"
+
+- name: "James Cheh"
+  group: ms
+  role: "MS, Mechanical and Aerospace Engineering"
+  start: "2023-07"
+  end: "2025-12"
+  topic: "Space tensile net structures"
+
+- name: "Arnob Das"
+  group: ms
+  role: "MS, Mechanical and Aerospace Engineering"
+  start: "2024-03"
+  end: "2025-12"
+  topic: "Robotic arm assisted 3D printing"
+  now: "Tesla"
+
+- name: "Adam Leicht"
+  group: undergrad
+  role: "Undergraduate research assistant"
+  start: "2022-08"
+  end: "2025-06"
+  topic: "Additive manufacturing and testing"
+  now: "Spirit AeroSystems"
+
+- name: "Soumik Dutta"
+  group: ms
+  role: "MS, Mechanical and Aerospace Engineering"
+  start: "2023-01"
+  end: "2024-12"
+  topic: "Modeling of manufacturing defects in composite structures"
+  now: "PhD student, Rutgers University"
+
+- name: "Mohammed Abir Mahdi"
+  group: ms
+  role: "MS, Mechanical and Aerospace Engineering"
+  start: "2022-08"
+  end: "2024-06"
+  topic: "Composite and latticed structures"
+  now: "PhD student, Purdue University"
+
+- name: "Jenna Jones"
+  group: undergrad
+  role: "Freshman Research Scholar"
+  start: "2023-10"
+  end: "2024-04"
+  topic: "Robotic arm assisted rapid material testing"
+
+- name: "Josiah Huff"
+  group: undergrad
+  role: "Freshman Research Scholar"
+  start: "2022-10"
+  end: "2023-12"
+  topic: "Rapid material testing"
+
+- name: "Brandon Pham"
+  group: undergrad
+  role: "Undergraduate research assistant"
+  start: "2021-09"
+  end: "2022-08"
+  topic: "Experiments and analysis of 3D printed sandwich panels"
+  now: "Tinker Air Force Base"

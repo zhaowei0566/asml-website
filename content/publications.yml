@@ -1,0 +1,492 @@
+# Publications. NEWEST FIRST within each section.
+# Numbers ([J28], [C50], ...) are assigned automatically from the order,
+# so to add a paper just paste a new block at the TOP of its section.
+#
+# Copy this block:
+#
+#   - authors: "First Author, Second Author and Wei Zhao"
+#     title: "Paper title"
+#     venue: "Journal or conference name"
+#     details: "Vol. 1, No. 2, pp. 3-4"     # optional
+#     year: 2027
+#     doi: "10.xxxx/xxxxx"                   # optional (just the DOI, no https)
+#     url: ""                                # optional, if there is no DOI
+#     code: ""                               # optional link
+#     preprint: ""                           # optional link
+#     note: ""                               # optional, e.g. "Best Paper Award"
+
+book_chapters:
+  - authors: "Varakini Sanmugadas, Rakesh K. Kapania, Wei Zhao, Sameer Mulani"
+    title: "Aeroelastic Tailoring of Laminated Composite Structures"
+    venue: "Composites, ASM Handbook, Vol. 21"
+    details: "edited by Nicholas J. Gianaris and John D. Russell, ASM International, pp. 302-318"
+    year: 2026
+    doi: "10.31399/asm.hb.v21.a0007184"
+  - authors: "Zhao, W., Sameer B. Mulani, Rakesh K. Kapania, and Mani Sadeghi"
+    title: "Computational Solid Mechanics and Fluid-Structure Interaction"
+    venue: "Gas Turbine Compressors and Fans: Fundamentals, Design, and Analysis"
+    details: "edited by S. R. Wellborn, T. I-P. Shih and V. Yang, AIAA, Reston, VA, pp. 367-413"
+    year: 2025
+    doi: "10.2514/5.9781624107221.0367.0413"
+
+journal_papers:
+  - authors: "Mishal Thapa, Zhao, W., and Sameer Mulani"
+    title: "Uncertainty Quantification and Global Sensitivity Analysis of the Thermal Buckling Response of Variable Angle Tow Laminates"
+    venue: "ASME Journal of Risk and Uncertainty in Engineering Systems, Part B: Mechanical Engineering"
+    year: 2026
+    note: "Accepted"
+  - authors: "Md Raqibul Hasan Prince, Soumik Dutta and Zhao, W."
+    title: "Vibration Analysis of Tow-steered Composite Laminates using Pixel-to-Mesh Modeling"
+    venue: "Composite Structures"
+    year: 2026
+    doi: "10.1016/j.compstruct.2026.121082"
+    code: "https://github.com/ASML-OSU/Pixel-to-Mesh-VAT-Model"
+  - authors: "Shi, P., Wang, Z. X., Hoang, V. N. V., Zhao, W., Xie, H., Kiran, R., and Yang, J."
+    title: "Thermal postbuckling analysis of functionally graded auxetic metamaterial plates supported by Winkler-Pasternak elastic foundation using artificial neural networks"
+    venue: "Applied Mathematical Modelling"
+    year: 2026
+    doi: "10.1016/j.apm.2026.117022"
+  - authors: "Mohammed Abir Mahdi, Christopher Crick and Zhao, W."
+    title: "Convolutional Neural Network and Image Processing-Based Approach for Homogenization of Lattice Structures"
+    venue: "Journal of Applied Mechanics"
+    year: 2026
+    doi: "10.1115/1.4071487"
+  - authors: "Miglani, J., Zhao, W., Kapania, R. K., Panwar, S., Gupta, R. and Aris, A."
+    title: "Theoretical and Experimental Analyses of Beam-Like Inflatables"
+    venue: "Aerospace Science and Technology"
+    year: 2025
+    doi: "10.1016/j.ast.2025.110701"
+  - authors: "Shi, P., Wang, Z. X., Hoang, V. N. V., Zhao, W., Xie, H., Kiran, R., and Yang, J."
+    title: "Analytical and Neural Network-based Approaches for Mechanical Postbuckling Analysis of Simply-supported Functionally Graded Graphene Origami-enabled Auxetic Metamaterial Plates"
+    venue: "Thin-Walled Structures"
+    year: 2025
+    doi: "10.1016/j.tws.2025.113606"
+  - authors: "Dutta, Soumik and Zhao, W."
+    title: "Buckling of Variable Angle Tow Steered Laminates considering Gap/Overlap Defects Identified using Innovative Image Processing"
+    venue: "Composite Structures"
+    details: "Vol. 368"
+    year: 2025
+    doi: "10.1016/j.compstruct.2025.119221"
+  - authors: "Agarwal, M., Zhao, W. and Kapania, R. K."
+    title: "Jacobi-Ritz Method for Buckling of Unitized Curvilinearly Stiffened Functionally Graded Plates"
+    venue: "AIAA Journal"
+    year: 2025
+    doi: "10.2514/1.J064977"
+  - authors: "Shuvodeep De, Shalini Jayaraman Rukmani, Xianhui Zhao, Cait Clarkson, Frederic Vautard, Samarthya Bhagi, Monojoy Goswam, Sana F Elyas, Zhao, W., Jeremy C. Smith, Arthur Ragauskas, Soydan Ozcan, Halil Tekinalp, Muqing Si, Jinrui Huang, Ximin He"
+    title: "Additive Manufacturing with Cellulose-Based Composites: Materials, Modeling, and Applications"
+    venue: "Advanced Functional Materials"
+    details: "Vol. 35, No. 7, 2414222, 2025"
+    year: 2024
+    doi: "10.1002/adfm.202414222"
+  - authors: "Varakini Sanmugadas, Jitish Miglani, Zhao, W., Siddhant Desai, Joseph A. Schetz, and Rakesh K. Kapania"
+    title: "Development of a Low-cost Flutter Test Bed with EPS Foam Model for Preliminary Wing Design"
+    venue: "Aerospace Science and Technology"
+    details: "Vol. 150, 109171"
+    year: 2024
+    doi: "10.1016/j.ast.2024.109171"
+  - authors: "Josh Melvin and Zhao, W."
+    title: "A Jacobi-Ritz Approach for Aeroelastic Analysis of Swept Distributed Propulsion Aircraft Wing"
+    venue: "ASME Journal of Vibration and Acoustics"
+    details: "Vol. 146, No. 3, 031002"
+    year: 2024
+    doi: "10.1115/1.4066309"
+  - authors: "De, S., Zhao, W. and Yuan, Z."
+    title: "Editorial: Lightweight Mechanical and Aerospace Structures and Materials"
+    venue: "Frontiers in Mechanical Engineering"
+    details: "Vol. 10, 1459814"
+    year: 2024
+    doi: "10.3389/fmech.2024.1459814"
+  - authors: "Borwankar, P., Zhao, W., Kapania, R. K. and Bansal, M."
+    title: "Optimization of hybrid composite laminates with distinct ply thicknesses using integer programming"
+    venue: "AIAA Journal"
+    year: 2023
+    doi: "10.2514/1.J062488"
+  - authors: "Zhao, W., Seo, J. and Kapania, R. K."
+    title: "Comparative Study of Skin-Stringer Connection Approaches for Stiffened Structures with Curvilinear Stiffeners"
+    venue: "AIAA Journal"
+    year: 2023
+    doi: "10.2514/1.J062923"
+  - authors: "Zhao, W. and Kapania, R. K."
+    title: "Buckling Analysis and Optimization of Stiffened Variable Angle Tow Laminates with A Cut-out Considering Manufacturing Constraints"
+    venue: "Journal of Composites Science"
+    details: "Vol. 6, No. 3, 80"
+    year: 2022
+    doi: "10.3390/jcs6030080"
+  - authors: "Borwankar, P., Zhao, W., Kapania, R. K. and Bansal, M."
+    title: "Two-level Weight Optimization of Composite Laminates using Integer Programming"
+    venue: "AIAA Journal"
+    year: 2022
+    doi: "10.2514/1.J061560"
+  - authors: "Singh, K., Zhao, W., Kapania, R. K."
+    title: "An Optimization Framework for Curvilinearly Stiffened Composite Pressure Vessels and Pipes"
+    venue: "Advances in Computational Design"
+    details: "Vol. 6, No. 1"
+    year: 2021
+    doi: "10.12989/acd.2021.6.1.15"
+  - authors: "Zhao, W. and Kapania, R. K."
+    title: "Skin-Stringers Assembly using Radial Basis Functions for Curvilinearly Stiffened Panels"
+    venue: "AIAA Journal"
+    details: "Vol. 59, No. 3, pp. 1125-1133"
+    year: 2021
+    doi: "10.2514/1.J059364"
+  - authors: "Gupta, R., Zhao, W. and Kapania, R. K."
+    title: "Controllability Gramian as the Control Design Objective in Aircraft MDAO using Curvilinear Spars and Ribs"
+    venue: "AIAA Journal"
+    year: 2020
+    doi: "10.2514/1.J059102"
+  - authors: "Zhao, W. and Kapania, R. K."
+    title: "Actuator Energy and Drag Minimizations of Blended-Wing-Body with Variable Camber Continuous Trailing-edge Flaps"
+    venue: "Engineering Optimization"
+    details: "Vol. 52, No. 9, pp. 1561-1587"
+    year: 2020
+    doi: "10.1080/0305215X.2019.1660776"
+  - authors: "Zhao, W., Gupta, A., Miglani, J., Regan, C. D., Kapania, R. K. and Seiler, P. J."
+    title: "Component Data Assisted Finite Element Model Updating of Composite Flying-wing Aircraft using Multi-level Optimization"
+    venue: "Aerospace Science and Technology"
+    year: 2019
+    doi: "10.1016/j.ast.2019.105486"
+  - authors: "Zhao, W. and Kapania, R. K."
+    title: "Bilevel Programming Optimization of Composite Flying-wing with Curvilinear Spars and Ribs"
+    venue: "AIAA Journal"
+    details: "Vol. 57, No. 6, pp. 2594-2608"
+    year: 2019
+    doi: "10.2514/1.J057892"
+  - authors: "Zhao, W. and Kapania, R. K."
+    title: "Prestressed Vibration of Stiffened Variable Angle Tow Laminated Plate"
+    venue: "AIAA Journal"
+    details: "Vol. 57, No. 6, pp. 2575-2593"
+    year: 2019
+    doi: "10.2514/1.J057719"
+    preprint: "https://github.com/zhaowei0566/SPAD/blob/master/AIAAJ_Paper_Data/prestressed_vibration_VAT_SP/AIAAJ_Prestressed_Vibration_Curved_Fiber_final.pdf"
+    code: "https://github.com/zhaowei0566/SPAD/tree/master/AIAAJ_Paper_Data/prestressed_vibration_VAT_SP"
+  - authors: "Zhao, W., Singh, K. A. and Kapania, R. K."
+    title: "Thermal Buckling Analysis and Optimization of Curvilinearly Stiffened Plates with Variable Angle Tow Laminates"
+    venue: "AIAA Journal of Spacecraft and Rockets"
+    year: 2018
+    doi: "10.2514/1.A34378"
+    preprint: "https://github.com/zhaowei0566/Thermal_VAT/blob/master/AIAA_JSR_Thermal_buckling_VAT_Curvilinear_R2_final.pdf"
+    code: "https://github.com/zhaowei0566/Thermal_VAT"
+  - authors: "Singh, K., Zhao, W., Jrad, M. and Kapania, R. K."
+    title: "Hybrid Optimization of Curvilinearly Stiffened Shells using Parallel Processing"
+    venue: "AIAA Journal of Aircraft"
+    details: "Vol. 56, No. 3, pp. 1068-1079"
+    year: 2018
+    doi: "10.2514/1.C035069"
+  - authors: "Zhao, W. and Kapania, R. K."
+    title: "Vibrational Analysis of Curvilinearly Stiffened Composite Panels Subjected to In-plane Loads"
+    venue: "AIAA Journal"
+    details: "Vol. 55, No. 3, pp. 981-997"
+    year: 2017
+    doi: "10.2514/1.J055047"
+  - authors: "Sheets, K., Wang, J., Zhao, W., Kapania, R. K. and Nain, A. S."
+    title: "Nanonet Force Microscopy for Measuring Cell Forces"
+    venue: "Biophysical Journal"
+    details: "Vol. 111, No. 1, pp. 197-207"
+    year: 2016
+  - authors: "Zhao, W. and Kapania, R. K."
+    title: "Buckling Analysis of Unitized Curvilinearly Stiffened Composite Panels"
+    venue: "Composite Structures"
+    details: "Vol. 135, pp. 365-382"
+    year: 2016
+    doi: "10.1016/j.compstruct.2015.09.041"
+
+conference_papers:
+  - authors: "Md Raqibul Hasan Prince, Levi Peck, Kathleen McNamara, and Wei Zhao"
+    title: "Affordable Composite Manufacturing Via Collaborative Robotic Automated Fiber-Placement Technology (CRAFT)"
+    venue: "SAMPE 2026"
+    details: "Seattle, WA, April 27-30"
+    year: 2026
+  - authors: "Arnob Das, Soroosh Farsian, Soumik Dutta, Liyaqat Ali Kamran and Wei Zhao"
+    title: "Process-Property-Performance in Large-Scale Robotic 3D Printing for Aerospace Applications"
+    venue: "ASME 2026 Aerospace Structures, Structural Dynamics, and Materials Conference"
+    details: "Long Beach, CA, June 8-10"
+    year: 2026
+    doi: "10.1115/SSDM2026-183283"
+  - authors: "James Cheh and Wei Zhao"
+    title: "Numerical and Experimental Analysis of Tensile Crosslinked Net Structures"
+    venue: "ASME 2026 Aerospace Structures, Structural Dynamics, and Materials Conference"
+    details: "Long Beach, CA, June 8-10"
+    year: 2026
+    doi: "10.1115/SSDM2026-182927"
+  - authors: "Md Raqibul Hasan Prince and Wei Zhao"
+    title: "Towpreg-wise Modeling for Composite Laminates Manufactured via Automated Fiber Placement"
+    venue: "AIAA SciTech 2026 Forum"
+    details: "Orlando, FL, January 12-16"
+    year: 2026
+    doi: "10.2514/6.2026-1079"
+  - authors: "Mayank Agarwal, Mohamed Elleithy, Rakesh K. Kapania, Pinar Acar, Wei Zhao"
+    title: "Multi-Scale Microstructure-Informed Modeling of Residual Stresses and Distortions in Additive Friction Stir Deposition"
+    venue: "AIAA SciTech 2026 Forum"
+    details: "Orlando, FL, January 12-16"
+    year: 2026
+    doi: "10.2514/6.2026-1670"
+  - authors: "Razaul Islam, Md Raqibul Hasan Prince, He Bai, Wei Zhao"
+    title: "Robotic Kinematic Modeling and Deformation of Composite Laminates via Automated Fiber Placement Manufacturing"
+    venue: "AIAA SciTech 2026 Forum"
+    details: "Orlando, FL, January 12-16"
+    year: 2026
+    doi: "10.2514/6.2026-1080"
+  - authors: "Wei Zhao, Md Raqibul Hasan Prince and Rakesh K. Kapania"
+    title: "Tightly Coupled Geometrically Nonlinear Structural and Aeroelastic Analysis of Flexible Wing Plate Model"
+    venue: "AIAA SciTech 2025 Forum"
+    details: "Orlando, FL, January 6-10"
+    year: 2025
+    doi: "10.2514/6.2025-0418"
+  - authors: "Md Raqibul Hasan Prince, Soumik Dutta and Wei Zhao"
+    title: "Vibration Analysis of Tow-Steered Laminates Considering Overlaps/Gaps Identified from Image Processing"
+    venue: "AIAA SciTech 2025 Forum"
+    details: "Orlando, FL, January 6-10"
+    year: 2025
+    doi: "10.2514/6.2025-1031"
+  - authors: "Md Raqibul Hasan Prince and Wei Zhao"
+    title: "Wrinkle deformation of curved prepreg slit-tapes tow-steered laminates during automated fiber placement"
+    venue: "American Society for Composites 39th Annual Technical Conference"
+    details: "San Diego, CA, October 21-24"
+    year: 2024
+  - authors: "Thapa, Mishal, Wei Zhao, and Sameer B. Mulani"
+    title: "Stochastic Thermal Buckling Analysis of Variable Angle Tow Composites"
+    venue: "ASME 2024 Aerospace Structures, Structural Dynamics, and Materials Conference"
+    details: "Vol. 87745, V001T01A002"
+    year: 2024
+    doi: "10.1115/SSDM2024-121632"
+  - authors: "Mahdi, Mohammed Abir, Christopher Crick, and Wei Zhao"
+    title: "Lattice Structure Design Using Machine Learning and Homogenization Approach"
+    venue: "ASME 2024 Aerospace Structures, Structural Dynamics, and Materials Conference"
+    details: "Vol. 87745, V001T01A015"
+    year: 2024
+    doi: "10.1115/SSDM2024-121612"
+    note: "ASME/Boeing Best Paper runner-up"
+  - authors: "Dutta, Soumik, Mohammed Abir Mahdi, and Wei Zhao"
+    title: "Reduced Order Modeling and Image Processing Based Structural Analysis of Tow Steered Composite Laminates Considering Gaps/Overlaps"
+    venue: "ASME 2024 Aerospace Structures, Structural Dynamics, and Materials Conference"
+    details: "Vol. 87745, V001T01A012"
+    year: 2024
+    doi: "10.1115/SSDM2024-121250"
+  - authors: "Cheh, James, and Wei Zhao"
+    title: "A New Class of Tensile Structure: Nets with Crosslinks"
+    venue: "AIAA 2024 Regional Student Conferences"
+    details: "Stillwater, OK, April 5-6"
+    year: 2024
+    doi: "10.2514/6.2024-84099"
+  - authors: "Dutta, Soumik, and Wei Zhao"
+    title: "POD and Approximate Reanalysis based ROMs for Tow Steered Laminated Structures Considering Manufacturing Defects"
+    venue: "AIAA 2024 Regional Student Conferences"
+    details: "Stillwater, OK, April 5-6"
+    year: 2024
+    doi: "10.2514/6.2024-83992"
+  - authors: "Ahmed, Samin Yaser, Soumik Dutta, and Wei Zhao"
+    title: "Toward the Strength of the Future: An Experimental and Computational Study of Kevlar-Epoxy Composite Laminates"
+    venue: "AIAA 2024 Regional Student Conferences"
+    details: "Stillwater, OK, April 5-6"
+    year: 2024
+    doi: "10.2514/6.2024-85570"
+  - authors: "Adam F. Leicht, Mohammed Abir Mahdi, Kathleen McNamara, Hadi Noori, Wei Zhao"
+    title: "Design, Manufacturing, and Experiments of Additive Manufactured Stiffened Thin-walled Plates"
+    venue: "AIAA SciTech 2024 Forum"
+    details: "Orlando, FL, January 8-12"
+    year: 2024
+    doi: "10.2514/6.2024-2077"
+    note: "AIAA Structures Best Paper"
+  - authors: "Mohammed Abir Mahdi, Soumik Dutta, Wei Zhao"
+    title: "Stiffness Tailoring for Improved Bending and Buckling of Variable Angle Tow Composite Sandwich Panels"
+    venue: "AIAA SciTech 2024 Forum"
+    details: "Orlando, FL, January 8-12"
+    year: 2024
+    doi: "10.2514/6.2024-0549"
+  - authors: "Fatemeh Hashemian, Zhao, W. and Yi Wang"
+    title: "A Reduced Order Model for Static and Buckling Analysis of Thin-Walled Stiffened Plate on a Non-Conformal Mesh"
+    venue: "ASME 2023 International Mechanical Engineering Congress and Exposition (IMECE2023)"
+    details: "New Orleans, LA, October 29 - November 2"
+    year: 2023
+  - authors: "Josh Melvin and Wei Zhao"
+    title: "A Jacobi-Ritz Approach for Flutter Analysis of Swept Distributed Propulsion Aircraft Wing"
+    venue: "ASME 2023 Aerospace Structures, Structural Dynamics, and Materials Conference"
+    details: "San Diego, CA, June 19-21, SSDM2023-106970"
+    year: 2023
+    url: "https://asmedigitalcollection.asme.org/ssdm/proceedings-abstract/SSDM2023/87141/1169210"
+  - authors: "Zhao, W. and Mohammed Abir Mahdi"
+    title: "Buckling Load Maximization of Stiffened Plates using Level Set Topology Optimization and Inverse Isoparametric Mapping Algorithm"
+    venue: "AIAA Aviation 2023 Forum"
+    details: "San Diego, CA and online, June 12-16"
+    year: 2023
+    doi: "10.2514/6.2023-4380"
+  - authors: "Zhao, W., Seo, J. and Kapania, R. K."
+    title: "Comparison of Various Skin-Stringer Connection Approaches for Stiffened Structures with Curvilinear Stiffeners"
+    venue: "AIAA SciTech 2023 Forum"
+    details: "National Harbor, MD and online"
+    year: 2023
+    doi: "10.2514/6.2023-1522"
+  - authors: "Agarwal, M., Zhao, W. and Kapania, R. K."
+    title: "Ritz Method Using Orthogonal Jacobi Polynomials for Buckling Analysis of Curvilinearly Stiffened Functionally Graded Plate"
+    venue: "AIAA SciTech 2023 Forum"
+    details: "National Harbor, MD and online"
+    year: 2023
+    doi: "10.2514/6.2023-1523"
+  - authors: "Miglani, J., Zhao, W., Kapania, R. K., Panwar, S. S. and Gupta, R."
+    title: "Theoretical and Experimental Analyses of Inflatable Structures"
+    venue: "AIAA SciTech 2023 Forum"
+    details: "National Harbor, MD and online"
+    year: 2023
+    doi: "10.2514/6.2023-0385"
+  - authors: "Zhao, W., Harrach, M., Kapania, R. K., Acar, P."
+    title: "Thermo-Mechanical Analysis of Residual Stresses and Distortions of Models Fabricated Using Additive Manufacturing"
+    venue: "AIAA SciTech 2022 Forum"
+    details: "San Diego, CA and virtual"
+    year: 2022
+    doi: "10.2514/6.2022-1631"
+  - authors: "Panwar, S. S., Gupta, R., Aris, A., Nam, T., Miglani, J., Zhao, W., Kapania, R. K."
+    title: "3D-Photogrammetric Modal Testing and Data Analysis of a Cantilevered Inflatable Wing"
+    venue: "AIAA SciTech 2022 Forum"
+    details: "San Diego, CA and virtual"
+    year: 2022
+    doi: "10.2514/6.2022-1513"
+  - authors: "Miglani, J., Zhao, W., Kapania, R. K., Panwar, S., Gupta, R. and Aris, A."
+    title: "System Identification for Modal and Flutter Analysis of an Inflatable Wing"
+    venue: "13th International Workshop on Structural Health Monitoring"
+    details: "Stanford, CA"
+    year: 2021
+  - authors: "Sanmugadas, V., Gupta, R., Zhao, W., Kapania, R. and Schmidt, D."
+    title: "Effect of Aeroelastic Tailoring of Composite Wing Skin Laminates on Controllability of Aircraft"
+    venue: "AIAA Aviation 2021 Forum"
+    details: "Virtual event"
+    year: 2021
+    doi: "10.2514/6.2021-3084"
+  - authors: "Zhao, W., Miglani, J., Desai, S., Kapania, R. K., Schetz, J. A., Aris, A. and Panwar, S. S."
+    title: "Structural and Aeroelastic Design, Analysis, and Experiments of Inflatable Airborne Wings"
+    venue: "AIAA SciTech 2021 Forum"
+    details: "Virtual event, January"
+    year: 2021
+    doi: "10.2514/6.2021-1817"
+  - authors: "Miglani, J., Zhao, W., Sanmugadas, V., Desai, S., Schetz, J. A. and Kapania, R. K."
+    title: "Design and Experiments of Aluminum Flat Plate and Expanded Polystyrene Foam Airfoil Flutter Test Articles"
+    venue: "AIAA SciTech 2021 Forum"
+    details: "Virtual event, January"
+    year: 2021
+    doi: "10.2514/6.2021-1497"
+  - authors: "Borwankar, P., Zhao, W., Kapania, R. K. and Bansal, M."
+    title: "Two-level Weight Optimization of Composite Laminates using Integer Programming"
+    venue: "AIAA SciTech 2021 Forum"
+    details: "Virtual event, January"
+    year: 2021
+    doi: "10.2514/6.2021-1966"
+  - authors: "Zhao, W., Gupta, R., Kapania, R. K. and Schmidt, D. K."
+    title: "Fuel Weight Minimization for Large N+3 Composite Transports with Multiple Control Surfaces"
+    venue: "AIAA SciTech 2020 Forum"
+    details: "January 7-10"
+    year: 2020
+    doi: "10.2514/6.2020-0663"
+  - authors: "Gupta, R., Zhao, W., Kapania, R. K. and Schmidt, D. K."
+    title: "Incorporating Flight Dynamics and Control Criteria into MDAO of Composite Aircraft"
+    venue: "AIAA SciTech 2020 Forum"
+    details: "January 7-10"
+    year: 2020
+    doi: "10.2514/6.2020-1966"
+  - authors: "Zhao, W. and Kapania, R. K."
+    title: "Buckling Analysis and Optimization of Stiffened Varying-Angle-Tow Laminates with Manufacturing Constraints"
+    venue: "American Society for Composites 34th Technical Conference"
+    details: "Atlanta, GA, September"
+    year: 2019
+    doi: "10.12783/asc34/31329"
+  - authors: "Gupta, R., Zhao, W. and Kapania, R. K."
+    title: "Investigation of Controllability Gramian as Control Objective in MDAO Framework"
+    venue: "AIAA Aviation 2019 Forum"
+    details: "Dallas, TX, June 17-21"
+    year: 2019
+    doi: "10.2514/6.2019-3550"
+  - authors: "Deshpande, R., Zhao, W., Jrad, M., and Kapania, R. K."
+    title: "Effect of Centrifugal Stiffening on the Natural Frequencies of a Flexible Drone in Roll Maneuvers"
+    venue: "AIAA SciTech 2019 Forum"
+    details: "San Diego, CA, January 7-11"
+    year: 2019
+    doi: "10.2514/6.2019-0761"
+  - authors: "Zhao, W., Gupta, A., Miglani, J., Regan, D. C., Kapania, R. K., and Seiler, P. J."
+    title: "Finite Element Model Updating of Composite Flying-wing Aircraft using Global/Local Optimization"
+    venue: "AIAA Atmospheric Flight Mechanics Conference, AIAA SciTech 2019 Forum"
+    details: "San Diego, CA, January 7-11"
+    year: 2019
+    doi: "10.2514/6.2019-1814"
+    note: "Invited paper"
+  - authors: "Zhao, W., Singh, K. and Kapania, R. K."
+    title: "Thermal-mechanical Buckling of Curvilinearly Stiffened Variable Angle Tow Laminated Panels"
+    venue: "AIAA Space Forum 2018"
+    details: "Orlando, FL, September 17-19"
+    year: 2018
+    doi: "10.2514/6.2018-5165"
+  - authors: "Jrad, M., Zhao, W., Kapania, R. K. and Schmidt, D. K."
+    title: "Elastic Axis Determination and Extraction of Vibration Mode Shapes of a Light Weight Composite Aircraft"
+    venue: "Multidisciplinary Analysis and Optimization Conference, AIAA Aviation 2018 Forum"
+    details: "Atlanta, GA, June"
+    year: 2018
+    doi: "10.2514/6.2018-3429"
+  - authors: "Zhao, W. and Kapania, R. K."
+    title: "Multiobjective Optimization of Composite Flying-wings with SpaRibs and Multiple Control Surfaces"
+    venue: "Multidisciplinary Analysis and Optimization Conference, AIAA Aviation 2018 Forum"
+    details: "Atlanta, GA"
+    year: 2018
+    doi: "10.2514/6.2018-3424"
+  - authors: "Zhao, W. and Kapania, R. K."
+    title: "BLP Optimization of Composite Flying-wing with SpaRibs and Multiple Control Surfaces"
+    venue: "AIAA/ASCE/AHS/ASC Structures, Structural Dynamics, and Materials Conference, AIAA SciTech 2018 Forum"
+    details: "Kissimmee, FL"
+    year: 2018
+    doi: "10.2514/6.2018-2150"
+  - authors: "Zhao, W. and Kapania, R. K."
+    title: "Static Aeroelastic Optimization of Aircraft Wings with Multiple Surfaces"
+    venue: "18th AIAA/ISSMO Multidisciplinary Analysis and Optimization Conference, AIAA Aviation 2017 Forum"
+    details: "Denver, CO, June"
+    year: 2017
+    doi: "10.2514/6.2017-4320"
+  - authors: "Zhao, W., Jrad, M., Gupta, R. and Kapania, R. K."
+    title: "Multidisciplinary Design, Analysis and Optimization of Performance Adaptive Aeroelastic Wings"
+    venue: "AIAA Atmospheric Flight Mechanics Conference, AIAA SciTech 2017 Forum"
+    details: "Grapevine, TX"
+    year: 2017
+    doi: "10.2514/6.2017-1392"
+    note: "Featured in [Aerospace America 2017 Year in Review](https://aerospaceamerica.aiaa.org/year-in-review/from-commercial-to-x-planes-a-year-of-design-progress/)"
+  - authors: "Singh, K., Zhao, W., Kapania, R. K."
+    title: "An Optimization Framework for Curvilinearly Stiffened Composite Pressure Vessels and Pipes"
+    venue: "ASME 2017 Pressure Vessels and Piping Conference"
+    details: "Waikoloa, HI"
+    year: 2017
+    doi: "10.1115/PVP2017-65469"
+  - authors: "Zhao, W., Muthirevula, N., Kapania, R. K., Gupta, A., Regan, D. C. and Seiler, P. J."
+    title: "A Subcomponent-based Finite Element Model Updating for a Composite Flying-wing Aircraft"
+    venue: "AIAA Atmospheric Flight Mechanics Conference, AIAA SciTech 2017 Forum"
+    details: "Grapevine, TX"
+    year: 2017
+    doi: "10.2514/6.2017-1393"
+  - authors: "Singh, K., Zhao, W. and Kapania, R. K."
+    title: "Optimal Design of Curvilinearly Stiffened Shells"
+    venue: "58th AIAA/ASCE/AHS/ASC Structures, Structural Dynamics, and Materials Conference"
+    details: "Grapevine, TX"
+    year: 2017
+    doi: "10.2514/6.2017-1830"
+  - authors: "Gupta, A., Zhao, W., Regan, C. D., Seiler, P., and Kapania, R. K."
+    title: "Identification of Symmetrical Structures with Fabrication and Damage Induced Asymmetry"
+    venue: "Experimental Vibration Analysis for Civil Structures (EVACES 2017)"
+    details: "Vol. 5, pp. 683-693, Springer, Cham"
+    year: 2017
+  - authors: "Zhao, W. and Kapania, R. K."
+    title: "Vibrational Analysis of Unitized Curvilinearly Stiffened Composite Panels Subjected to In-plane Loads"
+    venue: "57th AIAA/ASCE/AHS/ASC Structures, Structural Dynamics, and Materials Conference, AIAA SciTech 2016 Forum"
+    year: 2016
+    doi: "10.2514/6.2016-1500"
+  - authors: "Schmidt, D., Zhao, W. and Kapania, R. K."
+    title: "Flight-Dynamics and Flutter Analyses of a Flying-Wing Research Drone"
+    venue: "AIAA Atmospheric Flight Mechanics Conference, AIAA SciTech 2016 Forum"
+    details: "San Diego, CA"
+    year: 2016
+    doi: "10.2514/6.2016-1748"
+    note: "Invited paper"
+  - authors: "Zhao, W., Kapania, R. K., Schetz, J. A., Coggin, J. M., Allen, T. J. and Sexton, B. W."
+    title: "Nonlinear Aeroelastic Analysis of SUGAR Truss-braced Wing Wind-tunnel Model Under In-plane Loads"
+    venue: "56th AIAA/ASME/ASCE/AHS/ASC Structures, Structural Dynamics, and Materials Conference, AIAA SciTech 2015 Forum"
+    details: "Kissimmee, FL"
+    year: 2015
+    doi: "10.2514/6.2015-1173"
+  - authors: "Coggin, J. M., Kapania, R. K., Zhao, W., Schetz, J. A. and Hodigere-Siddaramaiah, V."
+    title: "Nonlinear Aeroelastic Analysis of a Truss Braced Wing Wind Tunnel Model"
+    venue: "55th AIAA/ASME/ASCE/AHS/ASC Structures, Structural Dynamics, and Materials Conference, AIAA SciTech 2014 Forum"
+    details: "National Harbor, MD"
+    year: 2014
+    doi: "10.2514/6.2014-0335"

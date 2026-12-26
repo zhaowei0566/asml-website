@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% macro avatar(p) %}
+{% if p.photo_path %}<img class="avatar" src="{{ p.photo_path }}" alt="Photo of {{ p.name }}" loading="lazy">{% else %}<span class="avatar" aria-hidden="true">{{ p.initials }}</span>{% endif %}
+{% endmacro %}
+{% block main %}
+<div class="wrap page">
+  <h1>People</h1>
+
+  <section class="pi">
+    {{ avatar(site.pi) }}
+    <div>
+      <p class="eyebrow">Principal investigator</p>
+      <h2>{{ site.pi.name }}</h2>
+      <p class="meta">{{ site.pi.title }}</p>
+      <p>{{ site.pi.bio }}</p>
+      <ul class="honors">
+        {% for h in site.pi.honors %}<li>{{ h }}</li>{% endfor %}
+      </ul>
+      <p class="links">
+        <a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a>
+        {% for l in site.pi.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
+      </p>
+    </div>
+  </section>
+
+  {% for label, members in current %}
+  <section>
+    <h2>{{ label }}</h2>
+    <div class="members">
+      {% for p in members %}
+      <article class="member">
+        {{ avatar(p) }}
+        <div>
+          <h3>{{ p.name }}</h3>
+          <p class="meta">{{ p.role }} · since {{ p.since }}</p>
+          {% if p.topic %}<p>{{ p.topic }}</p>{% endif %}
+          {% if p.award %}<p class="award">{{ p.award }}</p>{% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+
+  {% if alumni %}
+  <section>
+    <h2>Alumni</h2>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Name</th><th>In the lab as</th><th>Years</th><th>Worked on</th><th>Next step</th></tr></thead>
+        <tbody>
+          {% for p in alumni %}
+          <tr><td class="strong">{{ p.name }}</td><td>{{ p.role }}</td><td class="num">{{ p.years }}</td><td>{{ p.topic or "" }}</td><td>{{ p.now or "" }}</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+  {% endif %}
+</div>
+{% endblock %}
