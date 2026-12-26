@@ -196,6 +196,7 @@ conference_papers:
     venue: "SAMPE 2026"
     details: "Seattle, WA, April 27-30"
     year: 2026
+    doi: "10.33599/nasampe/s.26.19"
   - authors: "Arnob Das, Soroosh Farsian, Soumik Dutta, Liyaqat Ali Kamran and Wei Zhao"
     title: "Process-Property-Performance in Large-Scale Robotic 3D Printing for Aerospace Applications"
     venue: "ASME 2026 Aerospace Structures, Structural Dynamics, and Materials Conference"
