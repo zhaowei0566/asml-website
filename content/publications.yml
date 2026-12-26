@@ -252,11 +252,17 @@ journal_papers:
     doi: "10.1016/j.compstruct.2015.09.041"
 
 conference_papers:
+  - authors: "Sourabh Verma, Susmit Das Gupta, and Wei Zhao"
+    title: "Deep Learning Framework for Efficient Multiscale Progressive Failure Analysis of Fiber-Reinforced Composites"
+    venue: "AIAA SciTech 2027 Forum"
+    details: "Orlando, FL, January 14-18"
+    year: 2027
   - authors: "Md Raqibul Hasan Prince, Levi Peck, Kathleen McNamara, and Wei Zhao"
     title: "Affordable Composite Manufacturing Via Collaborative Robotic Automated Fiber-Placement Technology (CRAFT)"
     venue: "SAMPE 2026"
     details: "Seattle, WA, April 27-30"
     year: 2026
+    doi: "10.33599/nasampe/s.26.19"
   - authors: "Arnob Das, Soroosh Farsian, Soumik Dutta, Liyaqat Ali Kamran and Wei Zhao"
     title: "Process-Property-Performance in Large-Scale Robotic 3D Printing for Aerospace Applications"
     venue: "ASME 2026 Aerospace Structures, Structural Dynamics, and Materials Conference"
