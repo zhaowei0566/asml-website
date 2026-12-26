@@ -79,8 +79,8 @@ p { margin: 0; }
 .btn.ghost:hover { background: transparent; color: var(--accent); }
 .tow { margin: 0; }
 .tow svg { width: 100%; height: auto; display: block; }
-.tow .tows polyline { fill: none; stroke: var(--ink); stroke-width: 1; opacity: 0.45; }
-.tow .tows polyline.ref { stroke: var(--accent); stroke-width: 2.5; opacity: 1; }
+.tow .tows polygon { fill: var(--ink); fill-opacity: 0.16; stroke: var(--ink); stroke-opacity: 0.55; stroke-width: 0.75; stroke-linejoin: round; }
+.tow .tows polygon.ref { fill: var(--accent); fill-opacity: 0.85; stroke: var(--accent); stroke-opacity: 1; }
 .tow .edge { fill: none; stroke: var(--ink); stroke-width: 2; }
 figcaption { font-family: var(--mono); font-size: 0.75rem; color: var(--muted); margin-top: 0.6rem; line-height: 1.5; }
 

@@ -180,30 +180,43 @@ def group_by(items, field):
     return groups
 
 
-def tow_figure(t0=0.0, t1=45.0, w=520, h=300, n=26):
-    """Reference fiber paths of a tow-steered ply <T0|T1>: the fiber angle varies
-    linearly from T0 at the plate center to T1 at the edges; courses are shifted copies."""
-    half = w / 2
-    xs = [i * w / 80 for i in range(81)]
+def tow_figure(t0=0.0, t1=45.0, w=520, h=300, tow=13.5, coverage="overlaps"):
+    """A tow-steered ply <T0|T1> drawn tow by tow. Each tow is a band of constant
+    width laid along the reference path (fiber angle varies linearly from T0 at the
+    plate center to T1 at the edges). Courses are shifted copies of one another, so
+    neighbouring tows cannot stay flush everywhere:
+      coverage="gaps"     tows touch at the plate edges and leave gaps at the center
+      coverage="overlaps" tows touch at the center and overlap toward the edges
+    "tow" is the tow width in drawing units (the plate is w x h)."""
+    half, pad, steps = w / 2, 30, 120
+    xs = [-pad + i * (w + 2 * pad) / steps for i in range(steps + 1)]
+    angle = lambda x: math.radians(t0 + (t1 - t0) * min(abs(x - half) / half, 1.0))
     ys, y = [], 0.0
     for i, x in enumerate(xs):
         if i:
-            xm = (xs[i - 1] + x) / 2 - half
-            theta = math.radians(t0 + (t1 - t0) * abs(xm) / half)
-            y += math.tan(theta) * (x - xs[i - 1])
+            y += math.tan(angle((xs[i - 1] + x) / 2)) * (x - xs[i - 1])
         ys.append(y)
-    mid = ys[len(ys) // 2]
-    span = ys[-1] - ys[0]
-    step = (h + span) / n
-    paths = []
-    for k in range(n + 1):
-        pts = " ".join(f"{x:.1f},{h / 2 - (yy - mid) + (k - n / 2) * step:.1f}" for x, yy in zip(xs, ys))
-        cls = ' class="ref"' if k == n // 2 else ""
-        paths.append(f'<polyline{cls} points="{pts}"/>')
+    mid = (ys[0] + ys[-1]) / 2
+    widest = max(math.cos(math.radians(t0)), math.cos(math.radians(t1)))
+    narrowest = min(math.cos(math.radians(t0)), math.cos(math.radians(t1)))
+    shift = tow / (narrowest if coverage == "gaps" else widest)
+    count = int((h + (ys[-1] - ys[0])) / shift) + 2
+    bands = []
+    for k in range(count):
+        off = (k - (count - 1) / 2) * shift
+        top, bottom = [], []
+        for x, yy in zip(xs, ys):
+            th = angle(x)
+            cx, cy = x, h / 2 - (yy - mid) + off          # SVG y points down
+            nx, ny = math.sin(th) * tow / 2, math.cos(th) * tow / 2
+            top.append(f"{cx - nx:.1f},{cy - ny:.1f}")
+            bottom.append(f"{cx + nx:.1f},{cy + ny:.1f}")
+        cls = ' class="ref"' if k == count // 2 else ""
+        bands.append(f'<polygon{cls} points="{" ".join(top + bottom[::-1])}"/>')
     return Markup(
-        f'<svg viewBox="0 0 {w} {h}" role="img" aria-label="Curved fiber paths of a tow-steered composite ply">'
+        f'<svg viewBox="0 0 {w} {h}" role="img" aria-label="Tow-steered composite ply drawn tow by tow">'
         f'<defs><clipPath id="plate"><rect x="1" y="1" width="{w - 2}" height="{h - 2}"/></clipPath></defs>'
-        f'<g clip-path="url(#plate)" class="tows">{"".join(paths)}</g>'
+        f'<g clip-path="url(#plate)" class="tows">{"".join(bands)}</g>'
         f'<rect class="edge" x="1" y="1" width="{w - 2}" height="{h - 2}"/></svg>')
 
 
