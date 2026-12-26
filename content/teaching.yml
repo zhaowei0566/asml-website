@@ -21,6 +21,13 @@
   description: "Mechanics of composite structures, laminate manufacturing and testing, micromechanics, classical lamination theory, failure criteria (maximum stress and Tsai-Wu), thermal stress, moisture effects, and development of a composite analysis program."
   textbook: "Hyer, Stress Analysis of Fiber-Reinforced Composite Materials, updated edition, 2009"
 
+- number: "MAE 5080"
+  title: "Aerospace Structures"
+  level: graduate
+  terms: "Fall 2026"
+  description: "Design and analysis of flight structures, 2D and 3D elasticity, composite behavior, stress and deflection of thin-skinned stiffened structures, and an introduction to finite element methods."
+  textbook: "Megson, Aircraft Structures for Engineering Students"
+
 - number: "MAE 5503"
   title: "Mechanics of Advanced Composites for Structural Design"
   level: graduate
