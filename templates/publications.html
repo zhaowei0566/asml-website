@@ -18,7 +18,11 @@
         <li>
           <span class="tag">{{ p.tag }}</span>
           <p>
-            {{ p.authors_html }}, “{{ p.title }},” <em>{{ p.venue }}</em>{% if p.details %}, {{ p.details }}{% endif %}.
+            {{ p.authors_html }}, “{{ p.title }},” <em>{{ p.venue }}</em>
+            {%- if p.volume %}, Vol. {{ p.volume }}{% endif %}
+            {%- if p.issue %}, No. {{ p.issue }}{% endif %}
+            {%- if p.details %}, {{ p.details }}{% endif %}, {{ p.cite_year or p.year }}
+            {%- if p.pages %}, pp. {{ p.pages | replace("-", "–") }}{% elif p.article %}, Art. {{ p.article }}{% endif %}.
             <span class="pub-links">
               {% if p.doi %}<a href="{{ p.link }}">doi:{{ p.doi }}</a>{% elif p.link %}<a href="{{ p.link }}">Link</a>{% endif %}
               {% if p.preprint %}<a href="{{ p.preprint }}">Preprint</a>{% endif %}

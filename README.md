@@ -8,7 +8,7 @@ styling are automatic.
 | To add or change... | Edit this file | What happens automatically |
 |---|---|---|
 | A news item | `content/news.yml` | Sorted by date, grouped by year, newest 6 shown on the home page |
-| A paper | `content/publications.yml` | Paste at the top of its section. Numbered (J29, C51...), grouped by year, your name set in bold, DOI linked |
+| A paper | `content/publications.yml` | Paste at the top of its section. Numbered (J29, C51...), grouped by year, formatted as a full citation (volume, issue, year, pages), your name set in bold, DOI linked |
 | A group member | `content/people.yml` | Placed under PhD / MS / undergraduate. Add an `end` date and they move to the alumni table |
 | An open position | `content/positions.yml` | Set `open: true` or `false`. Open ones are announced on the home page |
 | A course or semester | `content/teaching.yml` | |
