@@ -3,7 +3,27 @@
 #
 # "body" takes plain paragraphs. Lines starting with "- " become a list.
 # Links work like [this](https://example.com).
+- title: "Undergraduate research assistant, Spring 2027: gust response of air mobility aircraft"
+  status: open
+  body: |
+    One paid position on the project "Gust Response of Full-Scale Advanced Air Mobility Aircraft." Future electric air taxis need long, lightweight wings. Light wings bend, and wind gusts hit them harder. You will help build a computer model that predicts how these wings respond.
 
+    What you will do:
+
+    - Add a wind-gust model to our wing simulation code
+    - Run simulations of long, light wings that carry electric propellers
+    - Plot the results and help write a conference paper
+
+    Who we are looking for:
+
+    - An OSU undergraduate in MAE or a related major
+    - Some coding in MATLAB, Python or Mathematica
+    - Dynamics or vibrations coursework is a plus, not required
+
+    About 10 hours per week at $14 per hour. To apply, email your résumé and unofficial transcript to [wzhao@okstate.edu](mailto:wzhao@okstate.edu).
+
+    Background reading: Melvin, J., and Zhao, W., "A Jacobi–Ritz Approach for Aeroelastic Analysis of Swept Distributed Propulsion Aircraft Wing," *ASME Journal of Vibration and Acoustics*, 146(3), 031002, 2024. [doi.org/10.1115/1.4066309](https://doi.org/10.1115/1.4066309)
+    
 - title: "Graduate research assistant (PhD / MS)"
   open: false
   body: |
