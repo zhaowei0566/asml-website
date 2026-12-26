@@ -4,12 +4,13 @@ name: "Aerospace Structures and Materials Laboratory"
 short_name: "ASML"
 university: "Oklahoma State University"
 since: 2021
-tagline: "Design, analysis, manufacturing and testing of structural and material concepts for advanced flight vehicles."
+tagline: "Design, analysis, manufacturing and testing of structural and material concepts for advanced vehicles."
 intro: >-
-  We combine computational mechanics with hands-on manufacturing and testing.
-  Current work centers on tow-steered composite laminates made by automated
-  fiber placement, multiscale modeling of composites, additively manufactured
-  structures, and aeroelasticity.
+  We take advanced composite structures from design to validated hardware. 
+  We design composite laminates, manufacture them by automated fiber placement, measure the material in situ 
+  as it is placed on the mold, then cure, test, and correlate experiments with numerical models. 
+  Alongside this, we develop multiscale models and AI-based methods for lightweight aerospace structures, 
+  and study aeroelasticity.
 
 # How many news items the home page shows.
 home_news_count: 6
