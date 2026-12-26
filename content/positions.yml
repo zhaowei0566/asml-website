@@ -4,7 +4,7 @@
 # "body" takes plain paragraphs. Lines starting with "- " become a list.
 # Links work like [this](https://example.com).
 - title: "Undergraduate research assistant, Spring 2027: gust response of air mobility aircraft"
-  status: open
+  status: true
   body: |
     One paid position on the project "Gust Response of Full-Scale Advanced Air Mobility Aircraft." Future electric air taxis need long, lightweight wings. Light wings bend, and wind gusts hit them harder. You will help build a computer model that predicts how these wings respond.
 
