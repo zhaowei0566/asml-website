@@ -257,6 +257,7 @@ conference_papers:
     venue: "AIAA SciTech 2027 Forum"
     details: "Orlando, FL, January 14-18"
     year: 2027
+    note: "Accepted"
   - authors: "Md Raqibul Hasan Prince, Levi Peck, Kathleen McNamara, and Wei Zhao"
     title: "Affordable Composite Manufacturing Via Collaborative Robotic Automated Fiber-Placement Technology (CRAFT)"
     venue: "SAMPE 2026"
