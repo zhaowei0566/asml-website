@@ -45,7 +45,7 @@
 - group: "Computing"
   items:
     - name: "OSU High Performance Computing Center: Pete supercomputer"
-      text: "Campus cluster used for large structural and multiscale simulations. [Details at hpcc.okstate.edu](https://hpcc.okstate.edu/pete-supercomputer.html)."
+      text: "Campus cluster used for large structural and multiscale simulations. [Details at hpcc.okstate.edu](https://hpcc.okstate.edu/)."
       specs:
         - "164 compute nodes: dual Intel Skylake 6130 CPUs, 96 GB RAM each"
         - "12 large-memory nodes: 768 GB RAM each"
