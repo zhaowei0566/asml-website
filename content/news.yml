@@ -6,7 +6,9 @@
 #   text: "What happened. Links work like [this](https://example.com)."
 #   photo: ""          # optional: file name in static/img/news/
 #   caption: ""        # optional: shown under the photo
-
+- date: "2027-01"
+  text: "Sourabh Verma and Susmit Das Gupta presented their studies at AIAA SciTech 2027 in Orlando, FL."
+  
 - date: "2026-11"
   text: "Our paper on vibration analysis of tow-steered laminates using pixel-to-mesh modeling (Prince, Dutta, Zhao) was published in [Composite Structures](https://doi.org/10.1016/j.compstruct.2026.121082). The [code](https://github.com/ASML-OSU/Pixel-to-Mesh-VAT-Model) is public."
 - date: "2026-10"
