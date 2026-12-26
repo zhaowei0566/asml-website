@@ -65,6 +65,13 @@
   end: "2026-05"
   topic: "Additive manufacturing and testing"
 
+- name: "Md Raqibul Hasan Prince"
+  group: ms
+  role: "MS, Mechanical and Aerospace Engineering"
+  start: "2022-08"
+  end: "2025-05"
+  topic: "Modeling and manfacturing of advanced composite structures"
+
 - name: "James Cheh"
   group: ms
   role: "MS, Mechanical and Aerospace Engineering"
