@@ -54,7 +54,7 @@
         - "More than 200,000 GB of RAM"
         - "More than 10 PB of storage"
     - name: "OSU High Performance Computing Center: Pete supercomputer"
-      text: "Campus cluster used for large structural and multiscale simulations. [Details at hpcc.okstate.edu](https://hpcc.okstate.edu/pete-supercomputer.html)."
+      text: "Campus cluster used for large structural and multiscale simulations."
       specs:
         - "6,688 processor cores and 20,352 GB of RAM in total"
         - "164 compute nodes: dual Intel Skylake 6130 CPUs (2.1 GHz), 96 GB RAM each"
